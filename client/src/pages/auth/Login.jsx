@@ -49,27 +49,36 @@ const Login = () => {
 
         <form onSubmit={handleSubmit} className="space-y-4">
           <div className="relative">
-            <Mail size={16} className="absolute left-3 top-3 text-gray-400" />
-            <input
-              type="email"
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-              placeholder="Email address"
-              required
-              className="input pl-9"
-            />
-          </div>
-          <div className="relative">
-            <Lock size={16} className="absolute left-3 top-3 text-gray-400" />
-            <input
-              type="password"
-              value={password}
-              onChange={(e) => setPassword(e.target.value)}
-              placeholder="Password"
-              required
-              className="input pl-9"
-            />
-          </div>
+  <Mail
+    size={16}
+    className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400"
+  />
+
+  <input
+    type="email"
+    value={email}
+    onChange={(e) => setEmail(e.target.value)}
+    placeholder="Email address"
+    required
+    className="input !pl-12"
+  />
+</div>
+
+<div className="relative">
+  <Lock
+    size={16}
+    className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400"
+  />
+
+  <input
+    type="password"
+    value={password}
+    onChange={(e) => setPassword(e.target.value)}
+    placeholder="Password"
+    required
+    className="input !pl-12"
+  />
+</div>
           <button type="submit" disabled={loading} className="btn-primary w-full py-2.5">
             {loading ? 'Logging in...' : 'Log In'}
           </button>

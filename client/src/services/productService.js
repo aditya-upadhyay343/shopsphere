@@ -15,5 +15,5 @@ export const productService = {
       .then((r) => r.data),
   deleteProduct: (id) => api.delete(`/products/${id}`).then((r) => r.data),
   deleteProductImage: (id, publicId) =>
-    api.delete(`/products/${id}/images/${publicId}`).then((r) => r.data),
+  api.delete(`/products/${id}/images/${encodeURIComponent(publicId)}`).then((r) => r.data),
 };

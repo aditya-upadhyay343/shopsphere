@@ -5,6 +5,7 @@ import { productService } from '../../services/productService';
 import { categoryService } from '../../services/categoryService';
 import ProductCard from '../../components/product/ProductCard';
 import { ProductGridSkeleton, ErrorState } from '../../components/common/States';
+import shoppingImage from "../../assets/shoping.jpg";
 
 const PERKS = [
   { icon: Truck, title: 'Free Shipping', desc: 'On orders above ₹499' },
@@ -68,7 +69,7 @@ const Home = () => {
           </div>
           <div className="hidden lg:flex justify-center">
             <img
-              src="https://picsum.photos/seed/shopsphere-hero/560/420"
+              src={shoppingImage}
               alt="ShopSphere marketplace"
               className="rounded-2xl shadow-2xl"
             />
